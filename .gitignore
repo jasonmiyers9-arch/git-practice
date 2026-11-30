@@ -1,6 +1,5 @@
 # Practice tasks stay on your computer. Do not commit this file.
 tasks.json
-
 # Python leftovers
 __pycache__/
 *.pyc
